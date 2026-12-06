@@ -27,4 +27,10 @@ This project contains the website source code for Westfam Dentistry, a family de
 
 ## Contact
 
-[Official Website](https://westfamdentistry.com)
+# Windsor Estates Family Dentistry
+
+Official website: [Windsor Estates Family Dentistry](https://westfamdentistry.com/)
+
+Learn more about our dental practice, oral health resources, and preventive dental care.
+
+Project Website: https://westfamdentistry.com/
